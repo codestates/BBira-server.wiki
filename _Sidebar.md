@@ -1,0 +1,11 @@
+- 홈
+- 팀
+  - [Work Log](https://github.com/codestates/BBira-server/wiki/Work-Log)
+  - [Team Rules](https://github.com/codestates/BBira-server/wiki/Team-Rules)
+- 기획
+  - [Requirements](https://github.com/codestates/BBira-server/wiki/Requirements)
+  - [pages](https://github.com/codestates/BBira-server/wiki/pages)
+  - [DB Schema](https://github.com/codestates/BBira-server/wiki/DB-Schema)
+  - [Wireframe](https://github.com/codestates/BBira-server/wiki/Wireframe)
+  - [System Architecture](https://github.com/codestates/BBira-server/wiki/System-Architecture)
+  - [API Document](https://github.com/codestates/BBira-server/wiki/API-Document)
