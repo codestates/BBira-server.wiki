@@ -1,3 +1,3 @@
-[Gitbook Link](https://app.gitbook.com/@chanyang721/s/practice/~/drafts/-MbdQJyxnvmiYMzuK18U/)
+[Gitbook Link](https://chanyang721.gitbook.io/practice/)
 
 ## Preview
