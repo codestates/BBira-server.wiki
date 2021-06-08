@@ -5,7 +5,7 @@
 - 기획
   - [Requirements](https://github.com/codestates/BBira-server/wiki/Requirements)
   - [pages](https://github.com/codestates/BBira-server/wiki/pages)
-  - [DB Schema](https://github.com/codestates/BBira-server/wiki/DB-Schema)
   - [Wireframe](https://github.com/codestates/BBira-server/wiki/Wireframe)
+  - [DB Schema](https://github.com/codestates/BBira-server/wiki/DB-Schema)
   - [System Architecture](https://github.com/codestates/BBira-server/wiki/System-Architecture)
   - [API Document](https://github.com/codestates/BBira-server/wiki/API-Document)
