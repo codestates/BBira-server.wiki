@@ -19,7 +19,7 @@
 
 ### commit message 규칙
 
-[type 종류](https://hyeran-story.tistory.com/99)_파일 이름 `ex) fix_app.js`
+[type 종류](https://hyeran-story.tistory.com/99) 파일 이름 `ex) fix app.js`
 
 - type 종류
 
