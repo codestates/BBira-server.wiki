@@ -21,7 +21,28 @@
 
 [type 종류](https://hyeran-story.tistory.com/99) 파일 이름 `ex) fix app.js`
 
-- type 종류
+**type 종류**
+- Feat → 새로운 기능 추가
+
+- Add → 새로운 파일 추가
+
+- Edit → 수정
+
+- Fix → 버그 수정
+
+- Refactor → 코드 리팩토링
+
+- Delete → 삭제
+
+- Update → 버전 업데이트
+
+- Rename → 이름 변경
+
+- Move → 코드나 파일의 이동
+
+- Modify → 수정
+
+- Correct → 문법 오류
 
 ### Issue 형식
 ```js
