@@ -1,4 +1,5 @@
 - 홈
+  - [Home](https://github.com/codestates/BBira-server/wiki)
 - 팀
   - [Work Log](https://github.com/codestates/BBira-server/wiki/Work-Log)
   - [Team Rules](https://github.com/codestates/BBira-server/wiki/Team-Rules)
