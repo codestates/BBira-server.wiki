@@ -2,7 +2,7 @@
 <summary>김솔희</summary>
 <div markdown="2">
 Position : Front_end <br>
-Stack : node.js, axios, react <br>
+Stack : `node.js`, `axios`, `react` <br>
 Contributions : <br>
 DB Schema 작성<br>
 아이디어 기획<br>
@@ -20,7 +20,7 @@ UI / UX 디자인<br>
 <summary>손용휘</summary>
 <div markdown="1">
 Position : Front_end <br>
-Stack : node.js, axios, react <br>
+Stack : `node.js`, `axios`, `react` <br>
 Contributions : <br>
 - DB Schema 작성<br>
 - gitbook 작성<br>
@@ -34,7 +34,7 @@ Contributions : <br>
 <summary>이찬양</summary>
 <div markdown="1">
 Position : Back_end <br>
-Stack : node.js, express, sequelize, mysql, axios<br>
+Stack : `node.js`, `express`, `sequelize`, `mysql`, `axios`<br>
 Contributions :<br>
 - gitbook API문서 작성<br>
 - DB Schema 작성 <br>
@@ -52,7 +52,7 @@ Contributions :<br>
 <summary>박민규</summary>
 <div markdown="1">
 Position : Back_end <br>
-Stack : node.js, express, sequelize, mysql, axios<br>
+Stack : `node.js`, `express`, `sequelize`, `mysql`, `axios`<br>
 Contributions :<br>
 - DB Schema 작성<br>
 - 아이디어 기획<br>
