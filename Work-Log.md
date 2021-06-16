@@ -4,15 +4,15 @@
 Position : Front_end <br>
 Stack : node.js, axios, react <br>
 Contributions : <br>
-DB Schema 작성<br>
-아이디어 기획<br>
-gitbook 작성<br>
-Store Card Item 슬라이드 기능 구현<br>
-CSS stylesheet 기능 구현<br>
-로그인 / 회원가입 구현<br>
-메인 페이지 구현<br>
-마이페이지 구현<br>
-UI / UX 디자인<br>
+- DB Schema 작성<br>
+- 아이디어 기획<br>
+- gitbook 작성<br>
+- Store Card Item 슬라이드 기능 구현<br>
+- CSS stylesheet 기능 구현<br>
+- 로그인 / 회원가입 구현<br>
+- 메인 페이지 구현<br>
+- 마이페이지 구현<br>
+- UI / UX 디자인<br>
 </div>
 </details>
 
