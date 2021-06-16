@@ -5,7 +5,7 @@
 ![Main Page](https://github.com/codestates/BBira-server/blob/master/Wiki_image/2%20-%20%E1%84%86%E1%85%A6%E1%84%8B%E1%85%B5%E1%86%AB%20%E1%84%91%E1%85%A6%E1%84%8B%E1%85%B5%E1%84%8C%E1%85%B5.png?raw=true)
 
 
-**isLogin**
+**isLogin - Nav**
 ![isLogin](https://github.com/codestates/BBira-server/blob/master/Wiki_image/3%20-%20nav%20-%20%E1%84%85%E1%85%A9%E1%84%80%E1%85%B3%E1%84%8B%E1%85%B5%E1%86%AB%20%E1%84%89%E1%85%B5.png?raw=true)
 
 
