@@ -10,3 +10,4 @@
   - [System Architecture](https://github.com/codestates/BBira-server/wiki/System-Architecture)
   - [UI Design](https://github.com/codestates/BBira-server/wiki/UI-Design)
   - [API Document](https://github.com/codestates/BBira-server/wiki/API-Document)
+  - [Teah Stack](https://github.com/codestates/BBira-server/wiki/Tech-Stack)
