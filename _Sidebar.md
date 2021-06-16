@@ -9,4 +9,4 @@
   - [DB Schema](https://github.com/codestates/BBira-server/wiki/DB-Schema)
   - [System Architecture](https://github.com/codestates/BBira-server/wiki/System-Architecture)
   - [API Document](https://github.com/codestates/BBira-server/wiki/API-Document)
-  - [UI Design]()
+  - [UI Design](https://github.com/codestates/BBira-server/wiki/UI-Design)
