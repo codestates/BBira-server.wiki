@@ -3,6 +3,9 @@ Welcome to the BBira-server wiki! <br>
 ## 프로젝트 이름
 
 팀(프로젝트) 이름 : BBira
+팀 로고
+![Team Logo]()
+
 
 ## about Project
 
