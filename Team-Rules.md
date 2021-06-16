@@ -1,7 +1,10 @@
+## Team Rules
+
 ### 협업 시간
 
-- 10:00am ~ 22:00pm ( zoom : Online, no cam, no mike )
-- 14:00pm ~ 14:30pm (중간 상황 점검)
+10:00am ~ 22:00pm ( zoom : Online, no cam, no mike)
+
+14:00pm ~ 14:30pm (중간 상황 점검)
 
 ### 지각 규칙
 
@@ -11,7 +14,7 @@
 
 12:00 ~ 13:00(1H)
 
-18:00 ~ 20:00(2H)
+18:00 ~ 19:30(1 : 30M)
 
 ### PR 규칙
 
@@ -19,65 +22,19 @@
 
 ### commit message 규칙
 
-[type 종류](https://hyeran-story.tistory.com/99) 파일 이름 `ex) fix app.js`
+제목만 간략히, 첫 글자는 **대문자**!
 
-**type 종류**
-- Feat → 새로운 기능 추가
+[type 종류](https://hyeran-story.tistory.com/99) 간략한 제목 `ex) Fix app.js`
 
-- Add → 새로운 파일 추가
-
-- Edit → 수정
-
-- Fix → 버그 수정
-
-- Refactor → 코드 리팩토링
-
-- Delete → 삭제
-
-- Update → 버전 업데이트
-
-- Rename → 이름 변경
-
-- Move → 코드나 파일의 이동
-
-- Modify → 수정
-
-- Correct → 문법 오류
+- Type 종류
 
 ### Issue 형식
-```js
 
-ISSUE
-- Group: `client`, `server`, `sr`
-- Type: `bug`, `feature`, `delete`
-- Detail: fix actions from client redux
-
-TODO
-- [ ] Job1
-- [ ] Job2
-- [ ] Job3
-
-Estimated time
-`0.5h`
-`1h`
-`1.5h`
-`2h`
-`2.5h`
-`3h`
-
-Labels
-- Estimated time: `E: 1h`
-- Group : `client, server`
-- Sprint: `Sprint__NUMBER__`
-- Urgency: `High`, `Middle`, `Low`
-```
-
-
-
+- 예시
 
 ### branch 이름 형식
 
-- featLogin `ex) feat + 기능명`
+- featLogin `ex) feat기능명`
 
 ### **변수 이름 : camelCase**
 
@@ -87,8 +44,14 @@ Labels
 
 - ClientSide
 
+### lint
+
+Prettier 초기값 
+
 ### 버전 규칙
 
 node.js : `15.13.0`
 
 npm : `7.7.6`
+
+---
