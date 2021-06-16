@@ -1,6 +1,6 @@
 ## 토글을 클릭해주세요! 
 
-<details open>
+<details>
   <summary>김솔희</summary>
     <ul>
       <li>Position : Front_end</li>
@@ -34,7 +34,7 @@
   </ul>
 </details>
 
-<details open>
+<details>
   <summary>손용휘</summary>
     <ul>
       <li>Position : Front_end</li>
@@ -65,7 +65,7 @@
 </details>
 
 
-<details open>
+<details>
   <summary>이찬양</summary>
     <ul>
       <li>Position : Back_end</li>
@@ -100,7 +100,7 @@
 </details>
 
 
-<details open>
+<details>
   <summary>박민규</summary>
     <ul>
       <li>Position : Back_end</li>
