@@ -5,7 +5,6 @@
   - [Team Rules](https://github.com/codestates/BBira-server/wiki/Team-Rules)
 - 기획
   - [Requirements](https://github.com/codestates/BBira-server/wiki/Requirements)
-  - [pages](https://github.com/codestates/BBira-server/wiki/pages)
   - [Wireframe](https://github.com/codestates/BBira-server/wiki/Wireframe)
   - [DB Schema](https://github.com/codestates/BBira-server/wiki/DB-Schema)
   - [System Architecture](https://github.com/codestates/BBira-server/wiki/System-Architecture)
