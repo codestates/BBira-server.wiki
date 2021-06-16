@@ -1,19 +1,35 @@
-<details>
-<summary>김솔희</summary>
-<div markdown="2">
-Position : Front_end <br>
-Stack : node.js, axios, react <br>
-Contributions : <br>
-- DB Schema 작성<br>
-- 아이디어 기획<br>
-- gitbook 작성<br>
-- Store Card Item 슬라이드 기능 구현<br>
-- CSS stylesheet 기능 구현<br>
-- 로그인 / 회원가입 구현<br>
-- 메인 페이지 구현<br>
-- 마이페이지 구현<br>
-- UI / UX 디자인<br>
-</div>
+<details open>
+  <summary>김솔희</summary>
+    <ul>
+      <li>Position : Front_end</li>
+      <li>Stack : node.js, axios, react</li>
+      <li>
+        <span>Contributions</span>
+        <ul>
+          <li>
+            <strong>Basic</strong>
+            <ul>
+              <li>DB Schema 작성</li>
+              <li>아이디어 기획</li>
+              <li>gitbook 작성</li>
+            </ul>
+          </li>
+        </ul>
+        <ul>
+          <li>
+            <strong>Front</strong>
+            <ul>
+              <li>Store Card Item 슬라이드 기능 구현</li>
+              <li>CSS stylesheet 기능 구현</li>
+              <li>로그인 / 회원가입 구현</li>
+              <li>메인 페이지 구현</li>
+              <li>마이페이지 구현</li>
+              <li>UI / UX 디자인</li>
+            </ul>
+          </li>
+        </ul>
+     </li>
+  </ul>
 </details>
 
 <details>
