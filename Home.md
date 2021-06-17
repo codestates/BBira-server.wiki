@@ -1,8 +1,7 @@
 Welcome to the BBira-server wiki! <br>
 [Notion Link](https://www.notion.so/chanyang721/First-Project-06-04-5567a3507a9942f78f37e0c59037dc65)
-## 프로젝트 이름
-
-팀(프로젝트) 이름 : BBira <br>
+## 프로젝트 이름 BBira <br>
+Logo<br>
 ![](https://github.com/codestates/BBira-server/blob/master/Wiki_image/logo.png)<br>
 
 ## about Project
