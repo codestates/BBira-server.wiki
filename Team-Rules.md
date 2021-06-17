@@ -25,18 +25,22 @@
 제목만 간략히, 첫 글자는 **대문자**!
 
 [type 종류](https://hyeran-story.tistory.com/99) 간략한 제목 `ex) Fix app.js`
-* Type 종류
-Feat → 새로운 기능 추가
-Add → 새로운 파일 추가
-Edit → 수정
-Fix → 버그 수정
-Refactor → 코드 리팩토링
-Delete → 삭제
-Update → 버전 업데이트
-Rename → 이름 변경
-Move → 코드나 파일의 이동
-Modify → 수정
-Correct → 문법 오류
+<details>
+  <summary>Type 종류</summary>
+<ul>
+<li>Feat → 새로운 기능 추가</li>
+<li>Add → 새로운 파일 추가</li>
+<li>Edit → 수정</li>
+<li>Fix → 버그 수정</li>
+<li>Refactor → 코드 리팩토링</li>
+<li>Delete → 삭제</li>
+<li>Update → 버전 업데이트</li>
+<li>Rename → 이름 변경</li>
+<li>Move → 코드나 파일의 이동</li>
+<li>Modify → 수정</li>
+<li>Correct → 문법 오류</li>
+<ul>
+</details>
 
 ### Issue 형식
 
