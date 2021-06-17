@@ -3,7 +3,7 @@ Welcome to the BBira-server wiki! <br>
 ## 프로젝트 이름
 
 팀(프로젝트) 이름 : BBira <br>
-팀 로고
+![](https://github.com/codestates/BBira-server/blob/master/Wiki_image/logo.png)<br>
 
 ## about Project
 
