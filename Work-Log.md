@@ -86,8 +86,8 @@
             <strong>Back</strong>
             <ul>
               <li>MULTER로 이미지 & 상품 정보를 DB에 저장</li>
-              <li>data CRUD 기능 및 join table 구현</li>
               <li>MySQL-Sequelize-CLI 구성 및 연결</li>
+              <li>data CRUD 기능 및 join table 구현</li>
               <li>crypto로 password hashing</li>
               <li>(RDS) Database 담당</li>
               <li>(EC2) Server 담당</li>
