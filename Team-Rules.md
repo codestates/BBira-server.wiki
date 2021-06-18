@@ -43,8 +43,45 @@
 </details>
 
 ### Issue 형식
+<details>
+  <summary>Issue 형식 예시</summary>
 
-- 예시
+<ul>
+   <strong>ISSUE</strong>
+    <ul>
+      <li>Group: client, server, sr</li>
+      <li>Type: bug, feature, delete</li>
+      <li>Detail: fix actions from client redux</li>
+    </ul>
+</ul>
+<ul>
+   <strong>TODO</strong>
+    <ul>
+      <li>[ ] Job1</li>
+      <li>[ ] Job2</li>
+      <li>[ ] Job3</li>
+    </ul>
+</ul>
+<ul>
+   <strong>Estimated time</strong>
+    <ul>
+     <li>0.5h</li>
+     <li>1h</li>
+     <li>2h</li>
+     <li>2.5h</li>
+     <li>3h</li>
+    </ul>
+</ul>
+<ul>
+   <strong>Labels</strong>
+    <ul>
+      <li>Estimated time: E:1h</li>
+      <li>Group : client, server</li>
+      <li>Sprint: Sprint__NUMBER__</li>
+      <li>Urgency: High, Middle, Low</li>
+    </ul>
+</ul>
+</details>
 
 ### branch 이름 형식
 
