@@ -1,8 +1,8 @@
-- 홈
+- Home
   - [Home](https://github.com/codestates/BBira-server/wiki)
-- 팀
+- Team
   - [Work Log](https://github.com/codestates/BBira-server/wiki/Work-Log)
-  - [Team Rules](https://github.com/codestates/BBira-server/wiki/Team-Rules)
+  - [BBira Rules](https://github.com/codestates/BBira-server/wiki/Team-Rules)
 - 기획
   - [Requirements](https://github.com/codestates/BBira-server/wiki/Requirements)
   - [Wireframe](https://github.com/codestates/BBira-server/wiki/Wireframe)
