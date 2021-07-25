@@ -3,7 +3,7 @@
 - Team
   - [Work Log](https://github.com/codestates/BBira-server/wiki/Work-Log)
   - [BBira Rules](https://github.com/codestates/BBira-server/wiki/Team-Rules)
-- 기획
+- Plan & Work
   - [Requirements](https://github.com/codestates/BBira-server/wiki/Requirements)
   - [Wireframe](https://github.com/codestates/BBira-server/wiki/Wireframe)
   - [DB Schema](https://github.com/codestates/BBira-server/wiki/DB-Schema)
